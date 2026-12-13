@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Balakrishnan R. — AI/ML Developer</title>
+<meta name="claude:search" content="Personal portfolio of Balakrishnan R., an AI and machine learning undergraduate in Chennai working on computer vision. Browse selected projects, internships, awards and certifications, open a Ctrl+K command palette, and switch between light and dark themes. Editorial, typography-led layout.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;800&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F4F0;--tx:#171717;--tx2:#686868;--sf:#fff;--bd:#DCDCD7;--ac:#C4512D;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101110;--tx:#F0F0ED;--tx2:#A0A09B;--sf:#191A19;--bd:#303230;--ac:#E57B52}}
+:root[data-theme="dark"]{--bg:#101110;--tx:#F0F0ED;--tx2:#A0A09B;--sf:#191A19;--bd:#303230;--ac:#E57B52}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 17px/1.6 Inter,system-ui,sans-serif}
+a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+h1,h2,h3{font-family:Geist,Inter,sans-serif;margin:0;letter-spacing:-.03em;line-height:1.05}
+.mono{font:400 13px/1.5 "IBM Plex Mono",ui-monospace,monospace;color:var(--tx2)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--sf);padding:8px;z-index:50}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--bd)}
+nav{max-width:1320px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:22px}
+.logo{font:800 20px Geist,sans-serif;text-decoration:none;letter-spacing:-.04em;margin-right:auto}
+nav a.l{text-decoration:none;color:var(--tx2);font-size:15px}nav a.l:hover{color:var(--tx)}
+.btn{font:inherit;font-size:14px;background:none;color:var(--tx);border:1px solid var(--bd);padding:7px 12px;cursor:pointer;border-radius:4px}
+.btn:hover{border-color:var(--tx)}.btn.p{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+main{max-width:1320px;margin:auto;padding:0 24px}
+.hero{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;padding:96px 0 72px;border-bottom:1px solid var(--bd)}
+.hero h1{grid-column:1/10;font-size:clamp(2.6rem,7.5vw,6.6rem);font-weight:800}
+.hero p.lead{grid-column:1/7;font-size:1.2rem;margin:28px 0 0}
+.hero .side{grid-column:9/13;grid-row:2;align-self:end;display:grid;gap:6px}
+.hero .cta{grid-column:1/8;display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ac);margin-right:8px}
+section{padding:80px 0;border-bottom:1px solid var(--bd);display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+section>h2{grid-column:1/4;font-size:1.9rem;align-self:start;position:sticky;top:90px}
+section>.body{grid-column:5/13}
+.proj{display:grid;grid-template-columns:1fr 2fr;gap:24px;padding:28px 0;border-top:1px solid var(--bd)}
+.proj:first-child{border-top:0;padding-top:0}.proj h3{font-size:1.6rem}
+.proj .t{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.tag{font:400 12px "IBM Plex Mono",monospace;border:1px solid var(--bd);padding:2px 8px;border-radius:3px;color:var(--tx2)}
+.proj a.go{color:var(--ac);font-weight:500}
+.row{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--bd)}.row:first-child{border-top:0;padding-top:0}
+.row h3{font-size:1.25rem;margin-bottom:6px}.row ul{margin:8px 0 0;padding-left:18px;color:var(--tx2)}
+.hl{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--bd)}
+.hl div{padding:22px;border-bottom:1px solid var(--bd);background:var(--sf)}.hl div:nth-child(odd){border-right:1px solid var(--bd)}
+.hl b{font:800 1.9rem Geist,sans-serif;display:block;letter-spacing:-.03em}
+dl{margin:0}dt{font-weight:500;margin-top:16px}dd{margin:2px 0 0;color:var(--tx2)}
+footer{max-width:1320px;margin:auto;padding:56px 24px 72px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer h2{font-size:clamp(2rem,5vw,3.6rem)}
+dialog{border:1px solid var(--bd);background:var(--sf);color:var(--tx);padding:0;width:min(560px,92vw);margin-top:12vh;border-radius:6px}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+#q{width:100%;border:0;border-bottom:1px solid var(--bd);background:none;color:inherit;font:inherit;padding:16px}
+#res{list-style:none;margin:0;padding:6px;max-height:50vh;overflow:auto}
+#res li a,#res li button{display:flex;justify-content:space-between;width:100%;padding:9px 10px;text-decoration:none;background:none;border:0;color:inherit;font:inherit;cursor:pointer;text-align:left;border-radius:3px}
+#res li.on>*{background:var(--bd)}
+.reveal{animation:in .7s cubic-bezier(.2,.7,.2,1) both}@keyframes in{from{opacity:0;transform:translateY(14px)}}
+@media(prefers-reduced-motion:reduce){.reveal{animation:none}html{scroll-behavior:auto}}
+@media(max-width:820px){.hero h1,.hero p.lead,.hero .side,.hero .cta,section>h2,section>.body{grid-column:1/13;grid-row:auto;position:static}
+.proj,.row{grid-template-columns:1fr;gap:8px}.hl{grid-template-columns:1fr}.hl div:nth-child(odd){border-right:0}nav a.l{display:none}.hero{padding:56px 0 48px}section{padding:56px 0}}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:12px 10px 12px 0;border-top:1px solid var(--bd);vertical-align:top}th{font-weight:500;width:34%}td{color:var(--tx2)}td.none{font-style:italic}
+body.rv .hero{padding:40px 0 32px}body.rv .hero h1{font-size:clamp(2rem,4vw,3rem)}body.rv .reveal{animation:none}body.rv #work .proj .t{display:none}body.rv section{padding:40px 0}body.rv #evidence{order:-1}
+.btn[aria-pressed="true"]{background:var(--tx);color:var(--bg)}
+@media print{header,footer .btn,dialog{display:none}section{break-inside:avoid;padding:24px 0}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Primary">
+<a class="logo" href="#top" aria-label="Balakrishnan R. home">BR</a>
+<a class="l" href="#work">Work</a><a class="l" href="#experience">Experience</a><a class="l" href="#recognition">Recognition</a><a class="l" href="#skills">Skills</a><a class="l" href="#contact">Contact</a>
+<button class="btn" id="cmdk" aria-haspopup="dialog">Search <span class="mono">Ctrl K</span></button>
+<button class="btn" id="rv" aria-pressed="false">Recruiter view</button>
+<button class="btn" id="theme" aria-label="Switch theme">Theme</button>
+</nav></header>
+<main id="main">
+<div class="hero" id="top">
+<h1 class="reveal">Engineering intelligent systems for real-world problems.</h1>
+<p class="lead reveal" style="animation-delay:.12s">I’m Balakrishnan, an AI/ML undergraduate working across computer vision, machine learning, and applied artificial intelligence.</p>
+<div class="side mono reveal" style="animation-delay:.2s">
+<span>Balakrishnan R.</span><span>AI/ML Developer, Computer Vision</span>
+<span>B.E. AI &amp; ML, Panimalar Engineering College</span>
+<span>Chennai · <time id="clock">--:--</time> IST</span>
+</div>
+<div class="cta reveal" style="animation-delay:.28s">
+<a class="btn p" href="#work">Selected work</a>
+<a class="btn" href="https://github.com/POWERBALA143" rel="noopener">GitHub</a>
+<a class="btn" href="https://linkedin.com/in/balakrishnan-r-bb84b3387" rel="noopener">LinkedIn</a>
+<a class="btn" href="mailto:rkg.powerbala@gmail.com?subject=Résumé%20request">Request résumé</a>
+</div>
+</div>
+
+<section id="work"><h2>Selected work</h2><div class="body">
+<article class="proj"><div><span class="mono">Live demo</span><h3>RapidRoute</h3></div><div><p>Emergency vehicle coordination system for vehicle movement, prioritisation and real-time monitoring.</p><div class="t"><span class="tag">Emergency response</span><span class="tag">Real-time monitoring</span></div><p><a class="go" href="https://v0-emergency-vehicle-coordination-p.vercel.app/" rel="noopener">Open the demo</a></p></div></article>
+<article class="proj"><div><span class="mono">Live demo</span><h3>Cortexa</h3></div><div><p>A multi-service AI platform covering data processing, automation, machine learning and analytics.</p><div class="t"><span class="tag">Platform</span><span class="tag">Automation</span><span class="tag">Analytics</span></div><p><a class="go" href="https://cortexa-services.vercel.app/services" rel="noopener">Open the demo</a></p></div></article>
+<article class="proj"><div><span class="mono">Case study pending</span><h3>AquaNexus</h3></div><div><p>AI-based environmental monitoring: oil spill detection from satellite imagery.</p><div class="t"><span class="tag">Satellite imagery</span><span class="tag">Detection</span></div></div></article>
+<article class="proj"><div><span class="mono">Case study pending</span><h3>ATLAS</h3></div><div><p>An autonomous financial agent built for a FinTech event at VIT.</p><div class="t"><span class="tag">AI agent</span><span class="tag">FinTech</span></div></div></article>
+</div></section>
+
+<section id="highlights"><h2>Highlights</h2><div class="body"><div class="hl">
+<div><b>₹1,00,000</b>Hackathon prize, CSI Origin</div>
+<div><b>1st place</b>technoVIT’26, VIT Chennai</div>
+<div><b>8.63 / 10</b>CGPA, B.E. AI &amp; ML (2024–2028)</div>
+<div><b>3 months</b>Deep Learning internship</div>
+<div style="grid-column:1/-1;border-right:0"><b>Best Poster</b>PECTEAM 2K25 International Conference</div>
+</div></div></section>
+
+<section id="experience"><h2>Experience</h2><div class="body">
+<div class="row"><span class="mono">Mar – Jun 2026</span><div><h3>Deep Learning Intern, UptoSkills</h3><ul><li>Vehicle detection with YOLOv8 and object tracking with ByteTrack.</li><li>Traffic surveillance video-processing pipelines.</li><li>Python and OpenCV: region-of-interest selection, virtual line detection, evidence capture.</li></ul></div></div>
+<div class="row"><span class="mono">Dec 2025</span><div><h3>Web Development Intern, Axcentra</h3><ul><li>Completed a one-month web development internship programme.</li></ul></div></div>
+</div></section>
+
+<section id="recognition"><h2>Recognition and credentials</h2><div class="body"><dl>
+<dt>First Place, CSI Origin</dt><dd>technoVIT’26, VIT Chennai. Prize money of ₹1,00,000.</dd>
+<dt>Best Poster Award</dt><dd>PECTEAM 2K25 International Conference, for “Urban Agriculture Using Hydroponics.”</dd>
+<dt>Programming in Java, Elite</dt><dd>NPTEL, IIT Kharagpur.</dd>
+<dt>Introduction to Machine Learning</dt><dd>NPTEL, IIT Madras.</dd>
+<dt>Introduction to Deep Learning</dt><dd>Infosys Springboard.</dd>
+</dl></div></section>
+
+<section id="skills"><h2>Skills</h2><div class="body"><dl>
+<dt>Languages</dt><dd>Python, Java, C, C++</dd>
+<dt>Machine learning and vision</dt><dd>Machine Learning, Deep Learning, Computer Vision, NLP, TensorFlow, PyTorch, OpenCV, YOLOv8, ByteTrack</dd>
+<dt>Cloud and tools</dt><dd>AWS, Docker, Git, Figma</dd>
+<dt>Other</dt><dd>IoT, Web Development</dd>
+</dl><p class="mono">Evidence for each skill: YOLOv8, ByteTrack, OpenCV and Python come from the UptoSkills internship.</p></div></section>
+
+<section id="evidence"><h2>Skill evidence</h2><div class="body"><table><caption class="mono" style="text-align:left;padding-bottom:10px">Only skills with evidence in the CV are mapped. The rest are listed above and will be linked as case studies are added.</caption>
+<tbody>
+<tr><th scope="row">YOLOv8, ByteTrack, OpenCV, Python</th><td>Deep Learning Internship at UptoSkills: vehicle detection, tracking and traffic surveillance pipelines.</td></tr>
+<tr><th scope="row">Deep Learning</th><td>UptoSkills internship; Introduction to Deep Learning (Infosys Springboard).</td></tr>
+<tr><th scope="row">Machine Learning</th><td>Introduction to Machine Learning (NPTEL, IIT Madras).</td></tr>
+<tr><th scope="row">Java</th><td>Programming in Java, Elite (NPTEL, IIT Kharagpur).</td></tr>
+<tr><th scope="row">Web Development</th><td>Axcentra internship; RapidRoute and Cortexa live demos.</td></tr>
+<tr><th scope="row">TensorFlow, PyTorch, NLP, AWS, Docker, Git, Figma, IoT, C, C++</th><td class="none">No supporting evidence added yet.</td></tr>
+</tbody></table>
+<p><button class="btn" onclick="window.print()" id="pr">Print this page</button></p></div></section>
+</main>
+<footer id="contact"><div><h2>Open to internships and collaboration.</h2><p class="mono">rkg.powerbala@gmail.com</p></div>
+<div><a class="btn p" href="mailto:rkg.powerbala@gmail.com">Send an email</a></div></footer>
+
+<dialog id="pal" aria-label="Command palette"><input id="q" placeholder="Search pages and links" autocomplete="off" aria-label="Search"><ul id="res"></ul></dialog>
+<script>
+(function(){
+var r=document.documentElement;
+try{var s=localStorage.getItem("theme");if(s)r.setAttribute("data-theme",s)}catch(e){}
+document.getElementById("theme").onclick=function(){var d=r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");var n=d==="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}};
+function tick(){document.getElementById("clock").textContent=new Date().toLocaleTimeString("en-IN",{timeZone:"Asia/Kolkata",hour:"2-digit",minute:"2-digit",hour12:false})}tick();setInterval(tick,30000);
+var pal=document.getElementById("pal"),q=document.getElementById("q"),res=document.getElementById("res"),idx=0,cur=[];
+var items=[["Work","#work"],["RapidRoute demo","https://v0-emergency-vehicle-coordination-p.vercel.app/"],["Cortexa demo","https://cortexa-services.vercel.app/services"],["Experience","#experience"],["Recognition and credentials","#recognition"],["Skills","#skills"],["Contact","#contact"],["GitHub","https://github.com/POWERBALA143"],["LinkedIn","https://linkedin.com/in/balakrishnan-r-bb84b3387"],["Email","mailto:rkg.powerbala@gmail.com"]];
+function fz(t,p){t=t.toLowerCase();var i=0;for(var c of p){i=t.indexOf(c,i);if(i<0)return false;i++}return true}
+function draw(){var p=q.value.toLowerCase().replace(/\s/g,"");cur=items.filter(function(i){return fz(i[0],p)});idx=Math.min(idx,Math.max(cur.length-1,0));
+res.innerHTML="";if(!cur.length){res.innerHTML="<li class='mono' style='padding:10px'>No matches. Try a project or section name.</li>";return}
+cur.forEach(function(i,n){var li=document.createElement("li");if(n===idx)li.className="on";var a=document.createElement("a");a.href=i[1];a.textContent=i[0];if(i[1][0]!=="#"&&i[1].indexOf("mailto")!==0)a.rel="noopener";a.onclick=function(){pal.close()};li.appendChild(a);res.appendChild(li)})}
+function open(){q.value="";idx=0;draw();pal.showModal();q.focus()}
+document.getElementById("cmdk").onclick=open;
+var rvb=document.getElementById("rv");function setRv(on){document.body.classList.toggle("rv",on);rvb.setAttribute("aria-pressed",on)}
+rvb.onclick=function(){setRv(!document.body.classList.contains("rv"))};
+if(location.hash==="#recruiter")setRv(true);
+try{document.getElementById("pr").onclick=function(){setRv(true);setTimeout(function(){window.print()},100)}}catch(e){}
+addEventListener("keydown",function(e){if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();pal.open?pal.close():open()}});
+q.addEventListener("input",function(){idx=0;draw()});
+q.addEventListener("keydown",function(e){if(e.key==="ArrowDown"){e.preventDefault();idx=Math.min(idx+1,cur.length-1);draw()}else if(e.key==="ArrowUp"){e.preventDefault();idx=Math.max(idx-1,0);draw()}else if(e.key==="Enter"&&cur[idx]){var a=res.querySelector(".on a");pal.close();a&&a.click()}});
+pal.addEventListener("click",function(e){if(e.target===pal)pal.close()});
+})();
+</script>
+</body>
+</html>
